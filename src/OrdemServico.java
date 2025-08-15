@@ -1,12 +1,13 @@
 import java.time.LocalDateTime;
 
-public class OrdemServico {
+public class OrdemServico
+{
     LocalDateTime dataEntrada;
     LocalDateTime previsao;
     String defeito;
-    String condicao;
+    String status;
     LocalDateTime dataSaida;
     int prioridade;
-    String Cuidados;
+    String observacoes;
 
 }

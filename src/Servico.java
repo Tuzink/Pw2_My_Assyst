@@ -1,4 +1,5 @@
-public class Servico {
+public class Servico
+{
     String descricao;
-    double orcamento;
+    double valor;
 }
